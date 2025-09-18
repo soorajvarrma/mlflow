@@ -1,0 +1,181 @@
+# Python
+
+# Byte-compiled / optimized / DLL files
+__pycache__/ *.pyc
+*.pyo
+*.pyd
+*.pyc
+*.pyo
+*.pyd
+*.pyc
+*.pyo
+*.pyd
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs
+dist
+downloads
+eggs
+.eggs
+lib
+lib64
+local
+pypi
+share
+sdist
+var
+wheels
+*.egg-info
+*.installed.cfg
+*.pydist.cfg
+*.spec
+MANIFEST
+METADATA
+*.whl
+
+# Logs
+*.log
+*.log.*
+*.log.[0-9]*
+*.log-[0-9][0-9]*
+*.log-[0-9][0-9][0-9]*
+
+# Unit test / debugging files
+*.pyc
+*.pyo
+*.pyd
+*.pyc
+*.pyo
+*.pyd
+*.pyc
+*.pyo
+*.pyd
+
+# User authentication info. The exact filename doesn't matter
+*.sass-cache
+*.cache
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3-journal
+*.sql
+*.sqlite
+*.sql
+
+# Tests
+.tox
+.coverage
+.coverage.*
+nosetests.xml
+nose_logs/
+htmlcov/
+
+# Translations
+*.mo
+*.pot
+
+# Django stuff:
+*.log
+local_settings.py
+db.sqlite3-journal
+db.sqlite3
+
+# Flask stuff:
+instance/
+.webassets-cache
+
+# Scrapy stuff:
+.scrapy-stats.json
+
+# Sphinx documentation
+docs/_build
+
+# Coverage data
+coverage.xml
+*.cover
+
+# Buildout metadata
+pylintrc
+report.xml
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# pyenv
+.pyenv
+
+# Environments
+.env
+.venv
+venv3
+venv/bin
+venv/lib
+venv/lib/python3.x/site-packages
+.venv/lib/python3.x/x86_64-linux-gnu
+.venv/lib/python3.x/x86_64-linux-gnu/lib-dynload
+.venv/lib/python3.x/x86_64-linux-gnu/lib/python3.x/os.py
+.venv/lib/python3.x/x86_64-linux-gnu/lib/python3.x/os.pyc
+.venv/lib/python3.x/x86_64-linux-gnu/lib/python3.x/__pycache__
+.venv/lib/python3.x/x86_64-linux-gnu/lib-dynload/Python.h
+.venv/lib/python3.x/x86_64-linux-gnu/lib/python3.7/config.log
+.venv/lib/python3.x/x86_64-linux-gnu/lib/python3.x/config.c
+.venv/lib/python3.x/x86_64-linux-gnu/lib/python3.x/config.c.in
+.venv/lib/python3.x/x86_64-linux-gnu/lib/python3.x/Makefile
+.venv/lib/python3.x/x86_64-linux-gnu/lib/python3.x/Modules/_io/Makefile
+.venv/lib/python3.x/x86_64-linux-gnu/lib/python3.x/Modules/_io/_iomodule.c
+.venv/lib/python3.x/x86_64-linux-gnu/lib/python3.x/Modules/_io/iobase.c
+.venv/lib/python3.x/x86_64-linux-gnu/lib/python3.x/Modules/_io/fileio.c
+.venv/lib/python3.x/x86_64-linux-gnu/lib/python3.x/Modules/_io/clinic.c
+.venv/lib/python3.x/x86_64-linux-gnu/lib/python3.x/Modules/_io/bufferedio.c
+.venv/lib/python3.x/x86_64-linux-gnu/lib/python3.x/Modules/_io/textio.c
+.venv/lib/python3.x/x86_64-linux-gnu/lib/python3.x/Modules/_io/sysmodule.c
+.venv/lib/python3.x/x86_64-linux-gnu/lib/python3.x/Modules/_io/iomodule.c
+.venv/lib/python3.x/x86_64-linux-gnu/lib/python3.x/Modules/_io/__init__.c
+.venv/lib/python3.x/x86_64-linux-gnu/lib/python3.x/Modules/posixmodule.c
+.venv/lib/python3.x/x86_64-linux-gnu/lib/python3.x/Modules/signalmodule.c
+.venv/lib/python3.x/x86_64-linux-gnu/lib/python3.x/Modules/selectmodule.c
+.venv/lib/python3.x/x86_64-linux-gnu/lib/python3.x/Modules/mmapmodule.c
+.venv/lib/python3.x/x86_64-linux-gnu/lib/python3.x/Modules/unixmodule.c
+.venv/lib/python3.x/x86_64-linux-gnu/lib/python3.x/Modules/posixmodule.c
+.venv/lib/python3.x/x86_64-linux-gnu/lib/python3.x/Modules/mathmodule.c
+.venv/lib/python3.x/x86_64-linux-gnu/lib/python3.x/Modules/_functool.c
+.venv/lib/python3.x/x86_64-linux-gnu/lib/python3.x/Modules/_functoolmodule.c
+.venv/lib/python3.x/x86_64-linux-gnu/lib/python3.x/Modules/itertoolmodule.c
+.venv/lib/python3.x/x86_64-linux-gnu/lib/python3.x/Modules/sysmodule.c
+.venv/lib/python3.x/x86_64-linux-gnu/lib/python3.x/Modules/_warnings.c
+.venv/lib/python3.x/x86_64-linux-gnu/lib/python3.x/Modules/_warningsmodule.c
+.venv/lib/python3.x/x86_64-linux-gnu/lib/python3.x/Modules/sre_compilemodule.c
+.venv/lib/python3.x/x86_64-linux-gnu/lib/python3.x/Modules/sre_constants.c
+.venv/lib/python3.x/x86_64-linux-gnu/lib/python3.x/Modules/sre_constantsmodule.c
+.venv/lib/python3.x/x86_64-linux-gnu/lib/python3.x/Modules/sre_compile.c
+.venv/lib/python3.x/x86_64-linux-gnu/lib/python3.x/Modules/sre_ext.c
+.venv/lib/python3.x/x86_64-linux-gnu/lib/python3.x/Modules/sre_ext_int.c
+.venv/lib/python3.x/x86_64-linux-gnu/lib/python3.x/Modules/sre_ext_intobject.c
+.venv/lib/python3.x/x86_64-linux-gnu/lib/python3.x/Modules/sre_parse.c
+.venv/lib/python3.x/x86_64-linux-gnu/lib/python3.x/Modules/sre_object.c
+.venv/lib/python3.x/x86_64-linux-gnu/lib/python3.x/Modules/sre_object.h
+.venv/lib/python3.x/x86_64-linux-gnu/lib/python3.x/Modules/sre_constants.h
+.venv/lib/python3.x/x86_64-linux-gnu/lib/python3.x/Modules/sre_compile.h
+.venv/lib/python3.x/x86_64-linux-gnu/lib/python3.x/Modules/sre_ext_intobject.h
+.venv/lib/python3.x/x86_64-linux-gnu/lib/python3.x/Modules/sre_ext_int.h
+.venv/lib/python3.x/x86_64-linux-gnu/lib/python3.x/Modules/sre_compile.c
+.venv/lib/python3.x/x86_64-linux-gnu/lib/python3.x/Modules/sre_ext_intobject.c
+.venv/lib/python3.x/x86_64-linux-gnu/lib/python3.x/Modules/sre_ext_int.c
+.venv/lib/python3.x/x86_64-linux-gnu/lib/python3.x/Modules/sre_object.h
+.venv/lib/python3.x/x86_64-linux-gnu/lib/python3.x/Modules/sre_object.c
+.venv/lib/python3.x/x86_64-linux-gnu/lib/python3.x/Modules/sre_ext_intobject.h
+.venv/lib/python3.x/x86_64-linux-gnu/lib/python3.x/Modules/sre_compile.h
+.venv/lib/python3.x/x86_64-linux-gnu/lib/python3.x/Modules/sre_ext_intobject.c
+.venv/lib/python3.x/x86_64-linux-gnu/lib/python3.x/Modules/sre_ext_int.c
+.venv/lib/python3.x/x86_64-linux-gnu/lib/python3.x/Modules/sre_object.h
+.venv/lib/python3.x/x86_64-linux-gnu/lib/python3.x/Modules/sre_object.c
+.venv/lib/python3.x/x86_64-linux-gnu/lib/python3.x/Modules/sre_ext_intobject.h
+.venv/lib/python3.x/x86_64-linux-gnu/lib/python3.x/Modules/sre_compile.h
+.venv/lib/python3.x/x86_64-linux-gnu/lib/python3.x/Modules/sre_ext_intobject.c
+.venv/lib/python3.x/x86_64-linux-gnu/lib/python3.x/Modules/sre_ext_int.c
